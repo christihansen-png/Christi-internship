@@ -3,9 +3,6 @@ import NFTCardSkeleton from '../UI/NFTCardSkeleton.jsx';
 
 const AuthorItems = ({ author, loading }) => {
 
-
-
-
   return (
     <div className="de_tab_content">
       <div className="tab-1">
@@ -16,7 +13,7 @@ const AuthorItems = ({ author, loading }) => {
       </div> 
       )) : author.nftCollection.map((item) => (
             <div className="col-lg-3 col-md-6 col-sm-6 col-xs-12" key={item.id}>
-             <NFTCard item={{ ...item, authorImage: author.authorImage }} />
+             <NFTCard item={{ ...item, authorImage: author.authorImage, authorId: author.authorId }} />
             </div>
           ))}
         </div>
