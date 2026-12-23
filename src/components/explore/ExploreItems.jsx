@@ -15,7 +15,6 @@ const ExploreItems = () => {
 useEffect(() => {
   async function fetchExploreItems() {
       const response = await axios.get(`https://us-central1-nft-cloud-functions.cloudfunctions.net/explore?filter=${filter}`);
-      console.log(response.data);
       setExploreItems(response.data);
       setLoading(false);
 }

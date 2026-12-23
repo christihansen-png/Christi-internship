@@ -1,7 +1,6 @@
 import { useState, useEffect } from "react";
 import { useKeenSlider } from "keen-slider/react";
 import axios from "axios";
-import NewItemsSkeleton from "../UI/NewItemsSkeleton.jsx"
 import NFTCard from "../UI/NFTCard.jsx";
 import NFTCardSkeleton from "../UI/NFTCardSkeleton.jsx";
 
