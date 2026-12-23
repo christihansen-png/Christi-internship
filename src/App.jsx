@@ -12,7 +12,7 @@ import "aos/dist/aos.css";
 function App() {
 
   useEffect(() => {
-  AOS.init({ mirror: true, duration:2500, easing: "ease-in-out"});
+  AOS.init({ mirror: true, duration:1000, easing: "ease-in-out"});
 }, []); 
 
   return (
